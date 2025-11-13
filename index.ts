@@ -1,3 +1,0 @@
-type clase = {
-    user:string;
-}
